@@ -1,0 +1,19 @@
+{
+  "nom_ferme": "AN Ferme",
+  "lignes": 16,
+  "colonnes": 16,
+  "tours_max": 20,
+  "nb_arbres_initiaux": 18,
+  "symbole_herbe": ".",
+  "symbole_arbre": "T",
+  "cout_deblayage_arbre": 10,
+  "gain_bois_arbre": 5,
+  "ressources_depart": {
+    "pieces": 150,
+    "ble": 10,
+    "oeufs": 0,
+    "lait": 0,
+    "bois": 15,
+    "reputation": 0
+  }
+}
