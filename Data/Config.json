@@ -5,7 +5,8 @@
   "tours_max": 20,
   "nb_arbres_initiaux": 18,
   "symbole_herbe": ".",
-  "symbole_arbre": "T",
+  "symbole_arbre": "A",
+  "symbole_ble": "B",
   "cout_deblayage_arbre": 10,
   "gain_bois_arbre": 5,
   "ressources_depart": {
