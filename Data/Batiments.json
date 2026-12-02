@@ -1,0 +1,116 @@
+{
+  "champ": {
+    "nom": "Champ",
+    "symbole": "B",
+    "cout": {
+      "pieces": 20
+    },
+    "prerequis": {},
+    "niveau_max": 3,
+    "consommation": {},
+    "production": {
+      "ble": 3
+    }
+  },
+  "poulailler": {
+    "nom": "Poulailler",
+    "symbole": "P",
+    "cout": {
+      "pieces": 40,
+      "bois": 5
+    },
+    "prerequis": {
+      "champ": 1
+    },
+    "niveau_max": 3,
+    "consommation": {
+      "ble": 2
+    },
+    "production": {
+      "oeufs": 4
+    }
+  },
+  "etable": {
+    "nom": "Etable",
+    "symbole": "E",
+    "cout": {
+      "pieces": 60,
+      "bois": 10
+    },
+    "prerequis": {
+      "poulailler": 1
+    },
+    "niveau_max": 3,
+    "consommation": {
+      "ble": 3
+    },
+    "production": {
+      "lait": 4
+    }
+  },
+  "scierie": {
+    "nom": "Scierie",
+    "symbole": "S",
+    "cout": {
+      "pieces": 35
+    },
+    "prerequis": {},
+    "niveau_max": 3,
+    "consommation": {},
+    "production": {
+      "bois": 4
+    }
+  },
+  "boulangerie": {
+    "nom": "Boulangerie",
+    "symbole": "L",
+    "cout": {
+      "pieces": 50,
+      "bois": 5
+    },
+    "prerequis": {
+      "champ": 1
+    },
+    "niveau_max": 3,
+    "consommation": {
+      "ble": 3
+    },
+    "production": {
+      "pieces": 15
+    }
+  },
+  "stand": {
+    "nom": "Stand",
+    "symbole": "T",
+    "cout": {
+      "pieces": 45,
+      "bois": 5
+    },
+    "prerequis": {},
+    "niveau_max": 3,
+    "consommation": {
+      "oeufs": 2
+    },
+    "production": {
+      "pieces": 20,
+      "reputation": 1
+    }
+  },
+  "grand_marche": {
+    "nom": "Grand Marche",
+    "symbole": "M",
+    "cout": {
+      "pieces": 120,
+      "bois": 20
+    },
+    "prerequis": {
+      "stand": 1
+    },
+    "niveau_max": 1,
+    "consommation": {},
+    "production": {
+      "reputation": 5
+    },
+    "victoire": true
+  }
+}
