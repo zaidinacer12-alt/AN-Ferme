@@ -1,3 +1,4 @@
+from Src.Carte import est_case_valide, est_case_libre, placer_symbole
 from Src.Ressources import peut_payer, payer, cout_amelioration
 
 
@@ -33,24 +34,27 @@ def victoire_atteinte(base):
 
 
 def construire(base, id_bat, ligne, colonne):
-    nb_lignes = len(base["carte"])
-    nb_colonnes = 0
-    if nb_lignes > 0:
-        nb_colonnes = len(base["carte"][0])
+    symbole_herbe = "."
+    if "config" in base and "symbole_herbe" in base["config"]:
+        symbole_herbe = base["config"]["symbole_herbe"]
 
-    if ligne < 0 or ligne >= nb_lignes or colonne < 0 or colonne >= nb_colonnes:
+    if not est_case_valide(base["carte"], ligne, colonne):
         return (False, "Coordonnees hors de la carte")
 
-    definition = base["def_batiments"][id_bat]
-    if base["carte"][ligne][colonne] != ".":
+    if not est_case_libre(base["carte"], ligne, colonne, symbole_herbe):
         return (False, "Case occupee")
+
+    definition = base["def_batiments"][id_bat]
+
     if not prerequis_ok(base, id_bat):
         return (False, "Prerequis manquants")
+
     if not peut_payer(base["ressources"], definition["cout"]):
         return (False, "Pas assez de ressources")
 
     payer(base["ressources"], definition["cout"])
-    base["carte"][ligne][colonne] = definition["symbole"]
+    placer_symbole(base["carte"], ligne, colonne, definition["symbole"])
+
     nouveau_bat = {
         "id": id_bat,
         "ligne": ligne,
