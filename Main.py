@@ -16,6 +16,7 @@ from Src.Batiments import (
     production_fin_de_tour,
     victoire_atteinte,
 )
+from Src.Evenements import appliquer_evenement_tour
 
 
 def afficher_menu_jeu():
@@ -156,6 +157,11 @@ def lancer_jeu():
             messages = production_fin_de_tour(base)
             for msg in messages:
                 print("  ->", msg)
+
+            message_evenement = appliquer_evenement_tour(tour, base["ressources"])
+            if message_evenement is not None:
+                print("  [Evenement] ->", message_evenement)
+
             if victoire_atteinte(base):
                 print("Victoire ! Le Grand Marche est construit !")
                 victoire = True
