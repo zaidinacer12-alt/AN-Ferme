@@ -2,12 +2,12 @@ import random
 
 
 def appliquer_evenement_tour(tour, ressources):
-    # N'agit qu'une fois tous les 3 tours (tour 3, 6, 9, ...)
+    
     if tour <= 0 or tour % 3 != 0:
         return None
 
     evenements = [
-        # Evenements positifs (aident le joueur)
+        
         {
             "nom": "Pluie benefique",
             "message": "La pluie fait pousser le ble (+8 ble).",
